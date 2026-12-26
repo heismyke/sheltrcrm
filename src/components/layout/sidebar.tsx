@@ -10,9 +10,8 @@ import { navItems } from "./nav";
 
 function Logo() {
   return (
-    <Link href="/" className="flex items-baseline gap-2">
-      <span className="font-serif text-3xl leading-none text-espresso">Stay</span>
-      <span className="text-[10px] tracking-[0.25em] text-taupe uppercase">Hotel CRM</span>
+    <Link href="/" className="font-serif text-3xl leading-none text-espresso">
+      Stay
     </Link>
   );
 }
