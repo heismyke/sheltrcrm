@@ -1,26 +1,45 @@
 @import "tailwindcss";
 
+/* Stay palette — warm espresso → linen, on white */
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #2f251e;
+  --espresso: #3b2f26;
+  --cocoa: #5c4a3d;
+  --taupe: #a68b6d;
+  --sand: #cdb89f;
+  --linen: #ede4d8;
+  --cream: #f8f4ee;
+  --line: #ece5dc;
+  --muted: #8a7a6c;
+  --olive: #6f7a55;
+  --rose: #a65a4c;
+  --amber: #b88a3e;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-espresso: var(--espresso);
+  --color-cocoa: var(--cocoa);
+  --color-taupe: var(--taupe);
+  --color-sand: var(--sand);
+  --color-linen: var(--linen);
+  --color-cream: var(--cream);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --color-olive: var(--olive);
+  --color-rose: var(--rose);
+  --color-amber: var(--amber);
+  --font-sans: var(--font-jost);
+  --font-serif: var(--font-dm-serif);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: var(--linen);
 }
